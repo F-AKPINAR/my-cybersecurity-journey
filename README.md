@@ -16,12 +16,13 @@ Hi! I'm **Ömer Faruk Akpınar**, an Aerospace Engineering student at Gaziantep 
 | **1** | Intro to Cybersecurity · Cyber Kill Chain · Incident Response | ✅ Completed | [Week-01](Week-01/README.md) |
 | **2** | Networking · Web Basics · LLM Security · OSINT · Cryptology | ✅ Completed | [Week-02](Week-02/README.md) |
 | **3** | Linux · Network Traffic Analysis · Nmap · Metasploit | ✅ Completed | [Week-03](Week-03/README.md) |
+| **4** | Service Enumeration & Misconfiguration: FTP · Redis · SSH · MySQL · VNC · NFS | ✅ Completed | [Week-04](Week-04/README.md) |
 
 ---
 
 ## 🧰 Tools I've Met
 
-`Linux` · `Nmap` · `Wireshark` · `tcpdump` · `Metasploit` · `telnet` · `base64/base32` · `hashing (MD5/SHA)` · `OSINT techniques`
+`Linux` · `Nmap` · `Wireshark` · `tcpdump` · `Metasploit` · `telnet` · `base64/base32` · `hashing (MD5/SHA)` · `OSINT techniques` · `ftp` · `redis-cli` · `ssh` · `mysql` · `VNC (Remmina)` · `NFS (showmount/mount)`
 
 ## 🎯 My Goals
 
